@@ -4,104 +4,154 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gabriel Lopes | Desenvolvedor Fullstack</title>
-  
-  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <meta name="description" content="Portfólio de Gabriel Lopes: desenvolvedor Fullstack e Mobile, estagiário em desenvolvimento e automação com foco em SEO técnico na Chili.">
+  <meta name="theme-color" content="#0a0a0c">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Bootstrap 5.3 & Bootstrap Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  
+
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111115' stroke='%23d4af37' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='22' fill='%23d4af37'%3E%26lt;GL/%26gt;%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="#">
-        <span class="text-gold">&lt;</span>GabrielLopes<span class="text-gold">/&gt;</span>
-      </a>
-      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" 
-              data-bs-target="#navbarNav" aria-controls="navbarNav" 
-              aria-expanded="false" aria-label="Menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto gap-lg-3">
-          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experiencia">Experiência</a></li>
-          <li class="nav-item"><a class="nav-link" href="#portfolio">Projetos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
-          <li class="nav-item">
-            <a class="btn btn-outline-gold btn-sm ms-lg-2 px-3 py-2" href="https://linkedin.com/in/gabriel-antônio-lopes-2ba74037a" target="_blank">
-              Contato
-            </a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
 
+  <!-- Navbar -->
+  <header class="nav-shell">
+    <nav class="navbar navbar-expand-lg custom-navbar">
+      <div class="container-fluid px-3 px-lg-4">
+        <a class="navbar-brand fw-bold" href="#inicio">
+          <span class="text-gold">&lt;</span>GabrielLopes<span class="text-gold">/&gt;</span>
+        </a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Abrir menu">
+          <i class="bi bi-list fs-2"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experiencia">Experiência</a></li>
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Projetos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-gold btn-sm px-3 py-2 magnetic" href="https://linkedin.com/in/gabriel-antônio-lopes-2ba74037a" target="_blank" rel="noopener">
+                Fale comigo
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
   <!-- Hero -->
-  <section class="hero d-flex align-items-center">
-    <div class="container text-center">
-      <span class="badge-tag mb-3 d-inline-block">Desenvolvedor Fullstack & Mobile</span>
-      <h1 class="display-4 fw-bold mb-3">
-        Olá, eu sou <span class="text-gradient-gold">Gabriel Lopes</span>
-      </h1>
-      <p class="lead text-secondary mx-auto mb-4" style="max-width: 620px;">
-        Transformando ideias em aplicações web e mobile escaláveis com foco em arquitetura limpa, experiência do usuário e performance.
-      </p>
-      <div class="d-flex justify-content-center gap-3 flex-wrap">
-        <a href="#portfolio" class="btn btn-gold btn-lg px-4">
-          Ver Projetos <i class="bi bi-arrow-down-short"></i>
-        </a>
-        <a href="https://github.com/galopes1" target="_blank" class="btn btn-dark-outline btn-lg px-4">
-          <i class="bi bi-github me-2"></i>GitHub
-        </a>
+  <section id="inicio" class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <span class="status-pill hero-in" style="--d:0">
+            <span class="pulse-dot"></span>
+            Estagiário na Chili · SEO técnico
+          </span>
+
+          <h1 class="hero-title hero-in" style="--d:1">
+            Olá, eu sou<br>
+            <span class="text-gradient-gold">Gabriel Lopes</span>
+          </h1>
+
+          <p class="hero-role hero-in" style="--d:2">
+            Eu trabalho com <span class="rotator" id="rotator" aria-live="polite">sites web</span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-text hero-in" style="--d:3">
+            Desenvolvedor Fullstack e Mobile com foco em arquitetura limpa, experiência do usuário, performance e automação.
+          </p>
+
+          <div class="d-flex gap-3 flex-wrap hero-in" style="--d:4">
+            <a href="#portfolio" class="btn btn-gold btn-lg px-4 magnetic">
+              Ver projetos <i class="bi bi-arrow-down-short"></i>
+            </a>
+            <a href="https://github.com/galopes1" target="_blank" rel="noopener" class="btn btn-dark-outline btn-lg px-4 magnetic">
+              <i class="bi bi-github me-2"></i>GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 hero-in" style="--d:5">
+          <div class="code-window spotlight" data-tilt>
+            <div class="code-bar">
+              <span></span><span></span><span></span>
+              <small>gabriel.ts</small>
+            </div>
+<pre class="code-body"><code><span class="c-k">const</span> <span class="c-v">gabriel</span> = {
+  <span class="c-p">cargo</span>: <span class="c-s">"Estagiário Dev &amp; Automação"</span>,
+  <span class="c-p">empresa</span>: <span class="c-s">"Chili"</span>,
+  <span class="c-p">foco</span>: [<span class="c-s">"SEO técnico"</span>, <span class="c-s">"Fullstack"</span>],
+  <span class="c-p">formação</span>: <span class="c-s">"ADS na FIAP"</span>,
+  <span class="c-p">disponível</span>: <span class="c-b">true</span>,
+};</code></pre>
+          </div>
+        </div>
       </div>
     </div>
+
+    <a href="#sobre" class="scroll-hint" aria-label="Rolar para baixo"><i class="bi bi-mouse"></i></a>
   </section>
+
+  <!-- Marquee de stack -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Angular</span><span>C# / .NET</span><span>Java</span><span>Python</span><span>PHP</span><span>MySQL</span><span>Firebase</span><span>SEO Técnico</span><span>Docker</span><span>Git</span>
+      <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Angular</span><span>C# / .NET</span><span>Java</span><span>Python</span><span>PHP</span><span>MySQL</span><span>Firebase</span><span>SEO Técnico</span><span>Docker</span><span>Git</span>
+    </div>
+  </div>
 
   <!-- Sobre -->
   <section id="sobre" class="py-6">
     <div class="container">
       <div class="row align-items-center g-5">
-        <div class="col-md-4 text-center">
+        <div class="col-md-4 text-center reveal">
           <div class="profile-frame mx-auto">
-            <img src="https://media.licdn.com/dms/image/v2/D4D03AQGamE80KDfvmw/profile-displayphoto-scale_400_400/B4DZvsVRLQIgAk-/0/1769196557965?e=1796860800&v=beta&t=VfYe97juTNondpaujh6y8wMm1qyQIH0XFmqnhuXbwd0" 
-                 class="img-fluid rounded-circle profile-img" alt="Foto Gabriel Lopes">
+            <img src="https://media.licdn.com/dms/image/v2/D4D03AQGamE80KDfvmw/profile-displayphoto-scale_400_400/B4DZvsVRLQIgAk-/0/1769196557965?e=1796860800&v=beta&t=VfYe97juTNondpaujh6y8wMm1qyQIH0XFmqnhuXbwd0"
+                 class="img-fluid rounded-circle profile-img" alt="Foto de Gabriel Lopes">
           </div>
         </div>
-        <div class="col-md-8">
-          <p class="section-subtitle mb-1">TRAJETÓRIA</p>
-          <h2 class="fw-bold mb-4">Sobre Mim</h2>
+        <div class="col-md-8 reveal" style="--rd:.1s">
+          <p class="section-subtitle mb-1">Trajetória</p>
+          <h2 class="section-title mb-4">Sobre mim</h2>
           <p class="text-secondary fs-5 mb-3">
-            Sou desenvolvedor Fullstack com dupla formação técnica em Informática (ETEC) e graduando em <strong>Análise e Desenvolvimento de Sistemas na FIAP</strong>.
+            Sou desenvolvedor Fullstack com dupla formação técnica em Informática e Desenvolvimento de Sistemas (ETEC) e graduando em <strong>Análise e Desenvolvimento de Sistemas na FIAP</strong>.
           </p>
           <p class="text-secondary mb-4">
-            Com vivência corporativa em gestão de dados, conformidade com a LGPD e relacionamento no <strong>IBOPE</strong>, uno visão de negócios à engenharia de software para construir sistemas web e mobile eficientes, escaláveis e centrados no usuário.
+            Atualmente sou estagiário em desenvolvimento e automação na <strong>Chili</strong>, atuando com foco em <strong>SEO técnico, análise de dados e otimização de processos</strong>. Antes, passei pelo <strong>IBOPE</strong>, onde desenvolvi conhecimentos em gestão de dados, conformidade com a LGPD e relacionamento. Hoje uno essa visão de negócios à engenharia de software para construir sistemas eficientes, escaláveis e centrados no usuário.
           </p>
           <div class="row g-3 pt-2">
             <div class="col-sm-6">
-              <div class="info-box">
+              <div class="info-box spotlight">
                 <i class="bi bi-mortarboard text-gold fs-4"></i>
                 <div>
                   <h6 class="mb-0 fw-semibold">Formação</h6>
-                  <small class="text-secondary">ADS — FIAP & Técnico em TI (ETEC)</small>
+                  <small class="text-secondary">ADS — FIAP & Técnico em Informática e Desenvolvimento de Sistemas (ETEC)</small>
                 </div>
               </div>
             </div>
             <div class="col-sm-6">
-              <div class="info-box">
+              <div class="info-box spotlight">
                 <i class="bi bi-code-slash text-gold fs-4"></i>
                 <div>
-                  <h6 class="mb-0 fw-semibold">Foco Principal</h6>
-                  <small class="text-secondary">Web Fullstack, Mobile & UI/UX</small>
+                  <h6 class="mb-0 fw-semibold">Foco principal</h6>
+                  <small class="text-secondary">Fullstack, Mobile, SEO técnico & Automação</small>
                 </div>
               </div>
             </div>
@@ -114,50 +164,76 @@
   <!-- Experiência & Formação -->
   <section id="experiencia" class="py-6 border-top border-subtle">
     <div class="container">
-      <div class="text-center mb-5">
-        <p class="section-subtitle mb-1">CARREIRA & EDUCAÇÃO</p>
-        <h2 class="fw-bold">Experiência e Formação</h2>
+      <div class="text-center mb-5 reveal">
+        <p class="section-subtitle mb-1">Carreira e educação</p>
+        <h2 class="section-title">Experiência e formação</h2>
       </div>
 
-      <div class="row g-4 justify-content-center">
-        <!-- Coluna Experiência Profissional -->
+      <div class="row g-5 justify-content-center">
         <div class="col-lg-6">
-          <h5 class="fw-bold mb-4 d-flex align-items-center gap-2">
-            <i class="bi bi-briefcase text-gold"></i> Experiência Profissional
+          <h5 class="fw-bold mb-4 d-flex align-items-center gap-2 reveal">
+            <i class="bi bi-briefcase text-gold"></i> Experiência profissional
           </h5>
           <div class="timeline-wrapper">
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-card">
+            <div class="timeline-item mb-4 reveal">
+              <div class="timeline-dot is-current"></div>
+              <div class="timeline-card spotlight">
                 <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
                   <div>
-                    <h5 class="fw-bold mb-0">Jovem Aprendiz — Administração & Relacionamento</h5>
-                    <span class="text-gold fw-medium">IBOPE - Instituto Brasileiro de Opinião Pública e Estatística </span>
+                    <h5 class="fw-bold mb-0">Estagiário em Desenvolvimento e Automação</h5>
+                    <span class="text-gold fw-medium">Chili</span>
+                  </div>
+                  <span class="tech-tag tag-live"><span class="pulse-dot"></span>Dez 2026 – Atual</span>
+                </div>
+                <p class="text-secondary small mb-2">
+                  Estágio nas campanhas de SEO ativas de clientes, com entregas por tarefa e foco em SEO técnico:
+                </p>
+                <ul class="timeline-list text-secondary small mb-3">
+                  <li>Publicação de conteúdo de blog e on-page</li>
+                  <li>Implementação de tagging e tracking</li>
+                  <li>Auditorias automatizadas e correção das otimizações técnicas encontradas</li>
+                  <li>Construção de relatórios e verificações automatizadas</li>
+                </ul>
+                <div class="d-flex gap-2 flex-wrap">
+                  <span class="skill-pill py-1 px-2 small">SEO Técnico</span>
+                  <span class="skill-pill py-1 px-2 small">Tagging &amp; Tracking</span>
+                  <span class="skill-pill py-1 px-2 small">Automação</span>
+                  <span class="skill-pill py-1 px-2 small">Relatórios</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card spotlight">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+                  <div>
+                    <h5 class="fw-bold mb-0">Jovem Aprendiz — Administração e Relacionamento</h5>
+                    <span class="text-gold fw-medium">IBOPE - Instituto Brasileiro de Opinião Pública e Estatística</span>
                   </div>
                   <span class="tech-tag">Jul 2026 – Nov 2026</span>
                 </div>
                 <p class="text-secondary small mb-3">
-                  Atuação em rotinas administrativas e de relacionamento em equipe, com foco na organização e atualização de bases de dados, contato direto com participantes para atualização cadastral e logística de recolhimento de equipamentos, garantindo a precisão das informações e o bom andamento operacional."
+                  Atuação em rotinas administrativas e de relacionamento em equipe, com foco na organização e atualização de bases de dados, contato direto com participantes para atualização cadastral e logística de recolhimento de equipamentos, garantindo a precisão das informações e o bom andamento operacional.
                 </p>
                 <div class="d-flex gap-2 flex-wrap">
                   <span class="skill-pill py-1 px-2 small">Organização de Dados</span>
                   <span class="skill-pill py-1 px-2 small">Conformidade LGPD</span>
-                  <span class="skill-pill py-1 px-2 small">Comunicação & Relacionamento</span>
+                  <span class="skill-pill py-1 px-2 small">Comunicação e Relacionamento</span>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Coluna Formação Acadêmica -->
         <div class="col-lg-6">
-          <h5 class="fw-bold mb-4 d-flex align-items-center gap-2">
-            <i class="bi bi-mortarboard text-gold"></i> Formação Acadêmica
+          <h5 class="fw-bold mb-4 d-flex align-items-center gap-2 reveal">
+            <i class="bi bi-mortarboard text-gold"></i> Formação acadêmica
           </h5>
           <div class="timeline-wrapper">
-            <div class="timeline-item mb-4">
+            <div class="timeline-item mb-4 reveal">
               <div class="timeline-dot"></div>
-              <div class="timeline-card">
+              <div class="timeline-card spotlight">
                 <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-1">
                   <h5 class="fw-bold mb-0">Análise e Desenvolvimento de Sistemas</h5>
                   <span class="tech-tag">Cursando</span>
@@ -169,16 +245,30 @@
               </div>
             </div>
 
-            <div class="timeline-item">
+            <div class="timeline-item mb-4 reveal">
               <div class="timeline-dot"></div>
-              <div class="timeline-card">
+              <div class="timeline-card spotlight">
                 <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-1">
-                  <h5 class="fw-bold mb-0">Dupla Habilitação Técnica em TI</h5>
-                  <span class="tech-tag">Concluído (2026)</span>
+                  <h5 class="fw-bold mb-0">Técnico em Desenvolvimento de Sistemas</h5>
+                  <span class="tech-tag">Jul 2024 – Dez 2025</span>
                 </div>
-                <span class="text-gold fw-medium d-block mb-2">ETEC Prof. Adhemar Batista Heméritas & ETEC Vila Formosa</span>
+                <span class="text-gold fw-medium d-block mb-2">ETEC Prof. Adhemar Batista Heméritas</span>
                 <p class="text-secondary small mb-0">
-                  Formação técnica em Desenvolvimento de Sistemas e Informática, com base sólida em lógica de programação, bancos de dados relacionais e desenvolvimento web.
+                  Formação técnica focada em lógica de programação, bancos de dados relacionais e desenvolvimento de sistemas.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card spotlight">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-1">
+                  <h5 class="fw-bold mb-0">Técnico em Informática para Internet</h5>
+                  <span class="tech-tag">Fev 2023 – Dez 2025</span>
+                </div>
+                <span class="text-gold fw-medium d-block mb-2">ETEC Vila Formosa</span>
+                <p class="text-secondary small mb-0">
+                  Formação abrangente em Tecnologia da Informação, envolvendo redes de computadores, infraestrutura, bancos de dados, estruturas de dados e desenvolvimento web.
                 </p>
               </div>
             </div>
@@ -191,17 +281,15 @@
   <!-- Portfólio -->
   <section id="portfolio" class="py-6 bg-surface">
     <div class="container">
-      <div class="text-center mb-5">
-        <p class="section-subtitle mb-1">PORTFÓLIO</p>
-        <h2 class="fw-bold">Projetos em Destaque</h2>
+      <div class="text-center mb-5 reveal">
+        <p class="section-subtitle mb-1">Portfólio</p>
+        <h2 class="section-title">Projetos em destaque</h2>
       </div>
 
       <div class="row g-4 justify-content-center">
-
-        <!-- Projeto 1: Coditech -->
-        <div class="col-lg-5 col-md-6">
-          <div class="card portfolio-card h-100">
-            <div class="card-media-wrapper d-flex align-items-center justify-content-center">
+        <div class="col-lg-5 col-md-6 reveal">
+          <div class="card portfolio-card spotlight h-100" data-tilt>
+            <div class="card-media-wrapper coditech-bg d-flex align-items-center justify-content-center">
               <img src="images/lobo.jpg" alt="Logo do Coditech" class="project-logo">
             </div>
             <div class="card-body d-flex flex-column p-4">
@@ -215,19 +303,18 @@
                 Aplicativo mobile educativo gamificado inspirado no Duolingo, desenvolvido para ensinar lógica de programação e fundamentos web para iniciantes de forma interativa.
               </p>
               <div class="pt-3 mt-2 border-top border-subtle">
-                <a href="https://coditnbech061ua.flutterflow.app" target="_blank" class="btn btn-gold w-100">
-                  Acessar Aplicativo <i class="bi bi-box-arrow-up-right ms-1"></i>
+                <a href="https://coditnbech061ua.flutterflow.app" target="_blank" rel="noopener" class="btn btn-gold w-100">
+                  Acessar aplicativo <i class="bi bi-box-arrow-up-right ms-1"></i>
                 </a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Projeto 2: E-commerce AR Mendonça -->
-        <div class="col-lg-5 col-md-6">
-          <div class="card portfolio-card h-100">
+        <div class="col-lg-5 col-md-6 reveal" style="--rd:.12s">
+          <div class="card portfolio-card spotlight h-100" data-tilt>
             <div class="card-media-wrapper">
-              <img src="images/ar-mendonca.jpg" alt="Preview E-commerce AR Mendonça" class="project-preview">
+              <img src="images/ar-mendonca.jpg" alt="Prévia do e-commerce AR Mendonça" class="project-preview">
             </div>
             <div class="card-body d-flex flex-column p-4">
               <div class="d-flex gap-2 flex-wrap mb-3">
@@ -241,106 +328,117 @@
                 Plataforma completa de comércio eletrônico desenvolvida como TCC em Informática, digitalizando o catálogo, carrinho de compras e gestão de pedidos de uma loja física.
               </p>
               <div class="pt-3 mt-2 border-top border-subtle">
-                <a href="https://galopes1.github.io/TCC/" target="_blank" class="btn btn-gold w-100">
-                  Abrir Projeto (Demo) <i class="bi bi-box-arrow-up-right ms-1"></i>
+                <a href="https://galopes1.github.io/TCC/" target="_blank" rel="noopener" class="btn btn-gold w-100">
+                  Abrir projeto (demo) <i class="bi bi-box-arrow-up-right ms-1"></i>
                 </a>
               </div>
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- Habilidades e Conhecimentos -->
+  <!-- Habilidades -->
   <section id="habilidades" class="py-6">
     <div class="container">
-      <div class="text-center mb-5">
-        <p class="section-subtitle mb-1">STACK TECNOLÓGICA</p>
-        <h2 class="fw-bold">Habilidades e Conhecimentos</h2>
+      <div class="text-center mb-5 reveal">
+        <p class="section-subtitle mb-1">Stack tecnológica</p>
+        <h2 class="section-title">Habilidades e conhecimentos</h2>
       </div>
 
-      <div class="row g-4">
-
-        <div class="col-lg-3 col-md-6">
-          <div class="skill-card h-100">
-            <div class="skill-icon mb-3"><i class="bi bi-window-sidebar"></i></div>
-            <h5 class="fw-bold mb-3">Frontend & UI</h5>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="skill-pill">HTML5</span>
-              <span class="skill-pill">CSS3</span>
-              <span class="skill-pill">JavaScript</span>
-              <span class="skill-pill">React</span>
-              <span class="skill-pill">Angular</span>
-              <span class="skill-pill">Bootstrap</span>
-              <span class="skill-pill">Figma</span>
-            </div>
+      <div class="bento">
+        <div class="skill-card spotlight bento-wide reveal">
+          <div class="skill-icon mb-3"><i class="bi bi-window-sidebar"></i></div>
+          <h5 class="fw-bold mb-3">Frontend e UI</h5>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">Angular</span>
+            <span class="skill-pill">Bootstrap</span>
+            <span class="skill-pill">Figma</span>
           </div>
         </div>
 
-        <div class="col-lg-3 col-md-6">
-          <div class="skill-card h-100">
-            <div class="skill-icon mb-3"><i class="bi bi-cpu"></i></div>
-            <h5 class="fw-bold mb-3">Backend</h5>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="skill-pill">C# / .NET</span>
-              <span class="skill-pill">Java</span>
-              <span class="skill-pill">Python</span>
-              <span class="skill-pill">PHP</span>
-              <span class="skill-pill">C++</span>
-            </div>
+        <div class="skill-card spotlight reveal" style="--rd:.08s">
+          <div class="skill-icon mb-3"><i class="bi bi-cpu"></i></div>
+          <h5 class="fw-bold mb-3">Backend</h5>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="skill-pill">C# / .NET</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">PHP</span>
+            <span class="skill-pill">C++</span>
           </div>
         </div>
 
-        <div class="col-lg-3 col-md-6">
-          <div class="skill-card h-100">
-            <div class="skill-icon mb-3"><i class="bi bi-database"></i></div>
-            <h5 class="fw-bold mb-3">Banco de Dados</h5>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="skill-pill">MySQL</span>
-              <span class="skill-pill">Oracle SQL</span>
-              <span class="skill-pill">Firebase</span>
-              <span class="skill-pill">MongoDB</span>
-              <span class="skill-pill">Data Modeler</span>
-            </div>
+        <div class="skill-card spotlight reveal" style="--rd:.04s">
+          <div class="skill-icon mb-3"><i class="bi bi-database"></i></div>
+          <h5 class="fw-bold mb-3">Banco de dados</h5>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Oracle SQL</span>
+            <span class="skill-pill">Firebase</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">Data Modeler</span>
           </div>
         </div>
 
-        <div class="col-lg-3 col-md-6">
-          <div class="skill-card h-100">
-            <div class="skill-icon mb-3"><i class="bi bi-git"></i></div>
-            <h5 class="fw-bold mb-3">DevOps & Outros</h5>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="skill-pill">Git & GitHub</span>
-              <span class="skill-pill">Linux</span>
-              <span class="skill-pill">Docker</span>
-              <span class="skill-pill">FlutterFlow</span>
-              <span class="skill-pill">Scrum</span>
-            </div>
+        <div class="skill-card spotlight reveal" style="--rd:.08s">
+          <div class="skill-icon mb-3"><i class="bi bi-git"></i></div>
+          <h5 class="fw-bold mb-3">DevOps e outros</h5>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="skill-pill">Git & GitHub</span>
+            <span class="skill-pill">Linux</span>
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">FlutterFlow</span>
+            <span class="skill-pill">Scrum</span>
           </div>
         </div>
 
+        <div class="skill-card spotlight bento-wide skill-highlight reveal" style="--rd:.12s">
+          <div class="skill-icon mb-3"><i class="bi bi-search"></i></div>
+          <h5 class="fw-bold mb-3">SEO técnico e automação <span class="tech-tag tag-live ms-2"><span class="pulse-dot"></span>Em prática na Chili</span></h5>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="skill-pill">SEO Técnico</span>
+            <span class="skill-pill">Tagging e tracking</span>
+            <span class="skill-pill">Auditorias automatizadas</span>
+            <span class="skill-pill">Relatórios automatizados</span>
+            <span class="skill-pill">Conteúdo on-page</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
+  </main>
 
   <!-- Footer -->
-  <footer class="py-4 border-top border-subtle">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
-      <p class="mb-0 text-secondary small">&copy; 2026 Gabriel Lopes. Todos os direitos reservados.</p>
-      <div class="d-flex gap-3">
-        <a href="https://linkedin.com/in/gabriel-antônio-lopes-2ba74037a" class="social-link" target="_blank" aria-label="LinkedIn">
-          <i class="bi bi-linkedin fs-5"></i>
-        </a>
-        <a href="https://github.com/galopes1" class="social-link" target="_blank" aria-label="GitHub">
-          <i class="bi bi-github fs-5"></i>
-        </a>
+  <footer class="py-5 border-top border-subtle footer-cta">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-7 reveal">
+          <h3 class="section-title mb-2">Vamos conversar?</h3>
+          <p class="text-secondary mb-0">Aberto a projetos, parcerias e novas ideias.</p>
+        </div>
+        <div class="col-md-5 text-md-end reveal" style="--rd:.1s">
+          <a href="https://linkedin.com/in/gabriel-antônio-lopes-2ba74037a" class="btn btn-gold btn-lg px-4 magnetic" target="_blank" rel="noopener">
+            <i class="bi bi-linkedin me-2"></i>Chamar no LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 pt-5 mt-4 border-top border-subtle">
+        <p class="mb-0 text-secondary small">&copy; 2026 Gabriel Lopes. Todos os direitos reservados.</p>
+        <div class="d-flex gap-3">
+          <a href="https://linkedin.com/in/gabriel-antônio-lopes-2ba74037a" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
+          <a href="https://github.com/galopes1" class="social-link" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github fs-5"></i></a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Bootstrap JS Bundle -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
